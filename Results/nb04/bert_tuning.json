@@ -1,0 +1,31 @@
+{
+  "rule": "best validation macro-F1 after 1 epoch on 30% of C-train",
+  "fixed": {
+    "batch": 16,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "max_len": 256
+  },
+  "n_train_subset": 9123,
+  "runs": [
+    {
+      "lr": 2e-05,
+      "val_macro_f1": 0.99443,
+      "val_loss": 0.02578,
+      "minutes": 1.2
+    },
+    {
+      "lr": 3e-05,
+      "val_macro_f1": 0.9947,
+      "val_loss": 0.02163,
+      "minutes": 1.2
+    },
+    {
+      "lr": 5e-05,
+      "val_macro_f1": 0.99576,
+      "val_loss": 0.01776,
+      "minutes": 1.2
+    }
+  ],
+  "best_lr": 5e-05
+}

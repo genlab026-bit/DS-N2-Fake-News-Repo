@@ -1,0 +1,10 @@
+{
+  "fig01_subject_label_heatmap": "ISOT subject cross-tabulation heatmap after cleaning (n = 38,018). Every subject value belongs to exactly one class, so the subject column alone identifies the label; it is therefore excluded from all text models.",
+  "fig02_cleaning_steps": "Real and fake articles remaining after each cleaning step. Cleaning removes mostly fake articles (empty texts and repeated copies), so the fake share falls from 52.3 to 45.0 percent.",
+  "fig03_leakage_R": "Share of test articles in the standard random split (R) with an exact or near copy in the training set (n = 4,490). The problem is concentrated in the fake class.",
+  "fig04_distilbert_training_curves": "Training loss (a, rolling mean, log scale) and validation loss per epoch (b) for the fine-tuned DistilBERT runs. With patience 1, the primary run (C, seed 42) stopped after epoch 2 and kept epoch 1; seed 43 trained for all four epochs.",
+  "fig05_protocol_comparison": "Test accuracy with bootstrap 95% CIs under protocols R, D and C (D for the SVM only). The y-axis starts at 98.8 percent: all differences are a fraction of a percentage point. The dashed line marks the subject-only baseline (100 percent). n = 4,490 (R) and 3,797 (D, C).",
+  "fig06_confusion_matrices": "Confusion matrices on the test sets of protocols R (top, n = 4,490) and C (bottom, n = 3,797); row percentages in brackets. Under C, most SVM errors are missed fake articles, while most seed-42 DistilBERT errors are real articles flagged as fake.",
+  "fig07_per_topic_accuracy": "Per-topic balanced accuracy under the clean protocol with bootstrap 95% CIs (y-axis starts at 85 percent). Labels give the errors on fake (F) and real (R) articles. The wide SVM interval in T2 reflects 10 missed fakes out of only 56.",
+  "fig08_token_attribution": "Token attribution under the clean protocol. (a) SVM: the 12 features with the largest weights in each direction (margin contribution per unit TF-IDF). (b) DistilBERT: words in the top-10 of at least two of the four topics, with their mean integrated-gradients attribution (logit margin toward fake); the number of topics is shown in brackets."
+}

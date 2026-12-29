@@ -1,0 +1,83 @@
+{
+  "status": "post-hoc / exploratory (defined after test results were seen)",
+  "rules": {
+    "tag_agency_name": "\\b(?:reuters|associated press|agence france|afp|bloomberg)\\b|\\(\\s*ap\\s*\\)",
+    "tag_dateline": "^\\s*[A-Z][A-Z.'/ -]{2,40}(?:\\([^)]{0,40}\\))?\\s*[-\u2013\u2014]\\s",
+    "tag_over_256_tokens": "DistilBERT tokens > 256",
+    "tag_under_50_words": "text_C < 50 words",
+    "tag_near_dup_group": "member of a near-duplicate group"
+  },
+  "base_rate_all_C_test": {
+    "tag_agency_name": {
+      "all": 0.016328680537266264,
+      "real": 0.010994263862332695,
+      "fake": 0.02287390029325513
+    },
+    "tag_dateline": {
+      "all": 0.0010534632604687912,
+      "real": 0.0019120458891013384,
+      "fake": 0.0
+    },
+    "tag_over_256_tokens": {
+      "all": 0.7911509086120622,
+      "real": 0.7093690248565966,
+      "fake": 0.8914956011730205
+    },
+    "tag_under_50_words": {
+      "all": 0.020805899394258625,
+      "real": 0.011950286806883365,
+      "fake": 0.03167155425219941
+    },
+    "tag_near_dup_group": {
+      "all": 0.0039504872267579665,
+      "real": 0.0038240917782026767,
+      "fake": 0.004105571847507331
+    }
+  },
+  "errors_svm": {
+    "n_errors": 28,
+    "tag_agency_name": {
+      "count": 1,
+      "share": 0.03571428571428571
+    },
+    "tag_dateline": {
+      "count": 0,
+      "share": 0.0
+    },
+    "tag_over_256_tokens": {
+      "count": 27,
+      "share": 0.9642857142857143
+    },
+    "tag_under_50_words": {
+      "count": 0,
+      "share": 0.0
+    },
+    "tag_near_dup_group": {
+      "count": 0,
+      "share": 0.0
+    }
+  },
+  "errors_bert42": {
+    "n_errors": 15,
+    "tag_agency_name": {
+      "count": 0,
+      "share": 0.0
+    },
+    "tag_dateline": {
+      "count": 0,
+      "share": 0.0
+    },
+    "tag_over_256_tokens": {
+      "count": 14,
+      "share": 0.9333333333333333
+    },
+    "tag_under_50_words": {
+      "count": 0,
+      "share": 0.0
+    },
+    "tag_near_dup_group": {
+      "count": 0,
+      "share": 0.0
+    }
+  }
+}

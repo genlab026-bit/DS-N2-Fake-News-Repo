@@ -1,0 +1,48 @@
+{
+  "val_macro_f1": {
+    "R": 0.99888,
+    "D": 0.99682,
+    "C": 0.99125,
+    "T": 0.9908
+  },
+  "final_models": {
+    "R": {
+      "settings_from": "C",
+      "n_features": 50000,
+      "train_seconds": 103.4
+    },
+    "D": {
+      "settings_from": "D",
+      "n_features": 50000,
+      "train_seconds": 95.1
+    },
+    "C": {
+      "settings_from": "C",
+      "n_features": 50000,
+      "train_seconds": 94.3
+    },
+    "T": {
+      "settings_from": "C",
+      "n_features": 50000,
+      "train_seconds": 89.4
+    },
+    "L": {
+      "T0": {
+        "train_n": 23193,
+        "test_n": 903
+      },
+      "T1": {
+        "train_n": 19286,
+        "test_n": 1399
+      },
+      "T2": {
+        "train_n": 23859,
+        "test_n": 856
+      },
+      "T3": {
+        "train_n": 24895,
+        "test_n": 639
+      }
+    }
+  }
+}

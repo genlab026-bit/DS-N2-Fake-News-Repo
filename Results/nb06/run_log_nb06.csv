@@ -1,0 +1,2 @@
+time_utc,notebook,kaggle_run,protocol,model,seed,pap_sha256,runtime_min,used_downstream,note,outputs
+2026-12-18 18:41:52,nb06_evaluation,,"S,R,D,C,T,L",evaluation only (no training),42,see nb01,1.7,paper tables and figures,"Cell 11 error tags are post-hoc; nb05 files from uploaded dataset nb05-attribution-outputs (copy of Notebook 5 outputs, as on GitHub Results/nb05)",results/*.json;results/*.csv;figures/*

@@ -1,0 +1,603 @@
+{
+  "protocol": "C",
+  "topics_from": "LDA K=4 on C-train text (Notebook 2); assignment as in Notebooks 3 and 5",
+  "correction": "Holm across the 4 topics, alpha 0.05",
+  "results": {
+    "T0": {
+      "name": "US domestic politics & economy",
+      "n": 903,
+      "n_real": 689,
+      "n_fake": 214,
+      "fake_share_all_splits": 0.2516,
+      "near_single_class_flag": false,
+      "svm": {
+        "n": 903,
+        "n_real": 689,
+        "n_fake": 214,
+        "errors": 8,
+        "false_positives": 4,
+        "false_negatives": 4,
+        "confusion_matrix": {
+          "tn": 685,
+          "fp": 4,
+          "fn": 4,
+          "tp": 210
+        },
+        "point": {
+          "accuracy": 0.991140642303433,
+          "precision_fake": 0.9813084112149533,
+          "recall_fake": 0.9813084112149533,
+          "f1_fake": 0.9813084112149533,
+          "macro_f1": 0.9877514479877378,
+          "balanced_accuracy": 0.9877514479877378,
+          "mcc": 0.9755028959754758,
+          "roc_auc": 0.9986435712057296,
+          "pr_auc": 0.9962036743398544
+        },
+        "ci95": {
+          "accuracy": [
+            0.9844961240310077,
+            0.9966777408637874
+          ],
+          "precision_fake": [
+            0.9629543094496364,
+            0.9956145139048495
+          ],
+          "recall_fake": [
+            0.9617479802337437,
+            0.9957636020509899
+          ],
+          "f1_fake": [
+            0.9680510422445907,
+            0.9931662870159453
+          ],
+          "macro_f1": [
+            0.9791640312897176,
+            0.9954858501648856
+          ],
+          "balanced_accuracy": [
+            0.9774256622973854,
+            0.9963758360832045
+          ],
+          "mcc": [
+            0.9584803467766106,
+            0.9909764079271688
+          ],
+          "roc_auc": [
+            0.9971342221898846,
+            0.9998709952104465
+          ],
+          "pr_auc": [
+            0.991990582084002,
+            0.9995753908519693
+          ]
+        }
+      },
+      "bert42": {
+        "n": 903,
+        "n_real": 689,
+        "n_fake": 214,
+        "errors": 4,
+        "false_positives": 4,
+        "false_negatives": 0,
+        "confusion_matrix": {
+          "tn": 685,
+          "fp": 4,
+          "fn": 0,
+          "tp": 214
+        },
+        "point": {
+          "accuracy": 0.9955703211517165,
+          "precision_fake": 0.981651376146789,
+          "recall_fake": 1.0,
+          "f1_fake": 0.9907407407407407,
+          "macro_f1": 0.9939147662946789,
+          "balanced_accuracy": 0.9970972423802613,
+          "mcc": 0.9879030236428648,
+          "roc_auc": 0.9999999999999999,
+          "pr_auc": 1.0
+        },
+        "ci95": {
+          "accuracy": [
+            0.991140642303433,
+            0.9988925802879292
+          ],
+          "precision_fake": [
+            0.9629454926624738,
+            0.9957278481012658
+          ],
+          "recall_fake": [
+            1.0,
+            1.0
+          ],
+          "f1_fake": [
+            0.9811230043541365,
+            0.9978593514448303
+          ],
+          "macro_f1": [
+            0.9877453347266166,
+            0.9985562207081761
+          ],
+          "balanced_accuracy": [
+            0.9940736338121182,
+            0.99929480621387
+          ],
+          "mcc": [
+            0.9757863942119047,
+            0.997116603011812
+          ],
+          "roc_auc": [
+            0.9999999999999999,
+            1.0
+          ],
+          "pr_auc": [
+            0.9999999999999998,
+            1.0000000000000002
+          ]
+        }
+      },
+      "mcnemar_bert42_vs_svm": {
+        "a_right_b_wrong": 8,
+        "a_wrong_b_right": 4,
+        "p_exact": 0.3876953125,
+        "p_holm": 1.0,
+        "significant_at_0.05": false
+      },
+      "acc_diff_bert42_minus_svm": {
+        "acc_diff_pp": 0.44296788482834915,
+        "ci95_pp": [
+          -0.2242524916943568,
+          1.1074197120708784
+        ]
+      },
+      "few_errors_note": "fewer than 10 errors for at least one model: report counts, do not interpret percentages"
+    },
+    "T1": {
+      "name": "Social-media & video-style commentary",
+      "n": 1399,
+      "n_real": 96,
+      "n_fake": 1303,
+      "fake_share_all_splits": 0.9187,
+      "near_single_class_flag": false,
+      "svm": {
+        "n": 1399,
+        "n_real": 96,
+        "n_fake": 1303,
+        "errors": 4,
+        "false_positives": 4,
+        "false_negatives": 0,
+        "confusion_matrix": {
+          "tn": 92,
+          "fp": 4,
+          "fn": 0,
+          "tp": 1303
+        },
+        "point": {
+          "accuracy": 0.9971408148677627,
+          "precision_fake": 0.9969395562356542,
+          "recall_fake": 1.0,
+          "f1_fake": 0.9984674329501916,
+          "macro_f1": 0.9885954186027553,
+          "balanced_accuracy": 0.9791666666666667,
+          "mcc": 0.9774458594004931,
+          "roc_auc": 0.9999040675364543,
+          "pr_auc": 0.9999929401891412
+        },
+        "ci95": {
+          "accuracy": [
+            0.9942816297355254,
+            0.9992852037169406
+          ],
+          "precision_fake": [
+            0.9938507656832023,
+            0.9992429977289932
+          ],
+          "recall_fake": [
+            1.0,
+            1.0
+          ],
+          "f1_fake": [
+            0.9969159004159647,
+            0.9996213555471413
+          ],
+          "macro_f1": [
+            0.9759274707656794,
+            0.9973932552073435
+          ],
+          "balanced_accuracy": [
+            0.9567834138486313,
+            0.9951956775700934
+          ],
+          "mcc": [
+            0.9529679104902518,
+            0.9948000399580013
+          ],
+          "roc_auc": [
+            0.9997118131470686,
+            1.0
+          ],
+          "pr_auc": [
+            0.9999787967656053,
+            1.0
+          ]
+        }
+      },
+      "bert42": {
+        "n": 1399,
+        "n_real": 96,
+        "n_fake": 1303,
+        "errors": 1,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "confusion_matrix": {
+          "tn": 95,
+          "fp": 1,
+          "fn": 0,
+          "tp": 1303
+        },
+        "point": {
+          "accuracy": 0.9992852037169406,
+          "precision_fake": 0.9992331288343558,
+          "recall_fake": 1.0,
+          "f1_fake": 0.9996164173379363,
+          "macro_f1": 0.9971904076218476,
+          "balanced_accuracy": 0.9947916666666667,
+          "mcc": 0.9943965257426224,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "ci95": {
+          "accuracy": [
+            0.997855611150822,
+            1.0
+          ],
+          "precision_fake": [
+            0.9976833529267841,
+            1.0
+          ],
+          "recall_fake": [
+            1.0,
+            1.0
+          ],
+          "f1_fake": [
+            0.9988403331940164,
+            1.0
+          ],
+          "macro_f1": [
+            0.9905537012070647,
+            1.0
+          ],
+          "balanced_accuracy": [
+            0.9825581395348837,
+            1.0
+          ],
+          "mcc": [
+            0.9812829184142482,
+            1.0
+          ],
+          "roc_auc": [
+            0.9999999999999999,
+            1.0
+          ],
+          "pr_auc": [
+            0.9999999999999998,
+            1.0000000000000002
+          ]
+        }
+      },
+      "mcnemar_bert42_vs_svm": {
+        "a_right_b_wrong": 4,
+        "a_wrong_b_right": 1,
+        "p_exact": 0.375,
+        "p_holm": 1.0,
+        "significant_at_0.05": false
+      },
+      "acc_diff_bert42_minus_svm": {
+        "acc_diff_pp": 0.21443888491778917,
+        "ci95_pp": [
+          -0.07147962830593713,
+          0.5718370264474637
+        ]
+      },
+      "few_errors_note": "fewer than 10 errors for at least one model: report counts, do not interpret percentages"
+    },
+    "T2": {
+      "name": "World news: governments & security",
+      "n": 856,
+      "n_real": 800,
+      "n_fake": 56,
+      "fake_share_all_splits": 0.0732,
+      "near_single_class_flag": false,
+      "svm": {
+        "n": 856,
+        "n_real": 800,
+        "n_fake": 56,
+        "errors": 11,
+        "false_positives": 1,
+        "false_negatives": 10,
+        "confusion_matrix": {
+          "tn": 799,
+          "fp": 1,
+          "fn": 10,
+          "tp": 46
+        },
+        "point": {
+          "accuracy": 0.9871495327102804,
+          "precision_fake": 0.9787234042553191,
+          "recall_fake": 0.8214285714285714,
+          "f1_fake": 0.8932038834951456,
+          "macro_f1": 0.9431836695288034,
+          "balanced_accuracy": 0.9100892857142857,
+          "mcc": 0.8902751180851219,
+          "roc_auc": 0.9980133928571429,
+          "pr_auc": 0.9833936091375891
+        },
+        "ci95": {
+          "accuracy": [
+            0.9789719626168224,
+            0.9941588785046729
+          ],
+          "precision_fake": [
+            0.9317985893416928,
+            1.0
+          ],
+          "recall_fake": [
+            0.7192505720823799,
+            0.9149379432624113
+          ],
+          "f1_fake": [
+            0.8269230769230769,
+            0.9492140513942043
+          ],
+          "macro_f1": [
+            0.9078645235361653,
+            0.9727247902044329
+          ],
+          "balanced_accuracy": [
+            0.8584725962898839,
+            0.9569167677467798
+          ],
+          "mcc": [
+            0.8238856021610963,
+            0.9460980523752639
+          ],
+          "roc_auc": [
+            0.9944695011660057,
+            0.9998762759047325
+          ],
+          "pr_auc": [
+            0.9584582710357038,
+            0.9982666407954943
+          ]
+        }
+      },
+      "bert42": {
+        "n": 856,
+        "n_real": 800,
+        "n_fake": 56,
+        "errors": 7,
+        "false_positives": 6,
+        "false_negatives": 1,
+        "confusion_matrix": {
+          "tn": 794,
+          "fp": 6,
+          "fn": 1,
+          "tp": 55
+        },
+        "point": {
+          "accuracy": 0.991822429906542,
+          "precision_fake": 0.9016393442622951,
+          "recall_fake": 0.9821428571428571,
+          "f1_fake": 0.9401709401709402,
+          "macro_f1": 0.967891112718699,
+          "balanced_accuracy": 0.9873214285714286,
+          "mcc": 0.9367765906266948,
+          "roc_auc": 0.99953125,
+          "pr_auc": 0.9937504267627189
+        },
+        "ci95": {
+          "accuracy": [
+            0.9859521028037384,
+            0.9976635514018691
+          ],
+          "precision_fake": [
+            0.8153703703703704,
+            0.969708276797829
+          ],
+          "recall_fake": [
+            0.9411470588235294,
+            1.0
+          ],
+          "f1_fake": [
+            0.888888888888889,
+            0.9807692307692307
+          ],
+          "macro_f1": [
+            0.9412912209552665,
+            0.9897627248373517
+          ],
+          "balanced_accuracy": [
+            0.9668972079667645,
+            0.9981650652142398
+          ],
+          "mcc": [
+            0.8866721451592018,
+            0.9795305960904845
+          ],
+          "roc_auc": [
+            0.9987317864181507,
+            1.0
+          ],
+          "pr_auc": [
+            0.9828256349274916,
+            1.0
+          ]
+        }
+      },
+      "mcnemar_bert42_vs_svm": {
+        "a_right_b_wrong": 10,
+        "a_wrong_b_right": 6,
+        "p_exact": 0.454498291015625,
+        "p_holm": 1.0,
+        "significant_at_0.05": false
+      },
+      "acc_diff_bert42_minus_svm": {
+        "acc_diff_pp": 0.4672897196261627,
+        "ci95_pp": [
+          -0.4672897196261627,
+          1.4018691588785104
+        ]
+      },
+      "few_errors_note": "fewer than 10 errors for at least one model: report counts, do not interpret percentages"
+    },
+    "T3": {
+      "name": "Foreign affairs: Russia, China, N. Korea",
+      "n": 639,
+      "n_real": 507,
+      "n_fake": 132,
+      "fake_share_all_splits": 0.2102,
+      "near_single_class_flag": false,
+      "svm": {
+        "n": 639,
+        "n_real": 507,
+        "n_fake": 132,
+        "errors": 5,
+        "false_positives": 0,
+        "false_negatives": 5,
+        "confusion_matrix": {
+          "tn": 507,
+          "fp": 0,
+          "fn": 5,
+          "tp": 127
+        },
+        "point": {
+          "accuracy": 0.9921752738654147,
+          "precision_fake": 1.0,
+          "recall_fake": 0.9621212121212122,
+          "f1_fake": 0.9806949806949807,
+          "macro_f1": 0.9878941046752627,
+          "balanced_accuracy": 0.9810606060606061,
+          "mcc": 0.9760765836547309,
+          "roc_auc": 0.99919311457773,
+          "pr_auc": 0.9974196583671104
+        },
+        "ci95": {
+          "accuracy": [
+            0.9843505477308294,
+            0.9984350547730829
+          ],
+          "precision_fake": [
+            1.0,
+            1.0
+          ],
+          "recall_fake": [
+            0.924984243697479,
+            0.991454802259887
+          ],
+          "f1_fake": [
+            0.9610304542618953,
+            0.9957090676650534
+          ],
+          "macro_f1": [
+            0.9759917753626941,
+            0.9973760419958575
+          ],
+          "balanced_accuracy": [
+            0.9624921218487396,
+            0.9957274011299435
+          ],
+          "mcc": [
+            0.953100160479188,
+            0.9947658037723901
+          ],
+          "roc_auc": [
+            0.9977535648828021,
+            1.0
+          ],
+          "pr_auc": [
+            0.992593389800355,
+            1.0
+          ]
+        }
+      },
+      "bert42": {
+        "n": 639,
+        "n_real": 507,
+        "n_fake": 132,
+        "errors": 3,
+        "false_positives": 3,
+        "false_negatives": 0,
+        "confusion_matrix": {
+          "tn": 504,
+          "fp": 3,
+          "fn": 0,
+          "tp": 132
+        },
+        "point": {
+          "accuracy": 0.9953051643192489,
+          "precision_fake": 0.9777777777777777,
+          "recall_fake": 1.0,
+          "f1_fake": 0.9887640449438202,
+          "macro_f1": 0.9928983429466876,
+          "balanced_accuracy": 0.9970414201183432,
+          "mcc": 0.9858966023136752,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "ci95": {
+          "accuracy": [
+            0.9890453834115805,
+            1.0
+          ],
+          "precision_fake": [
+            0.948905109489051,
+            1.0
+          ],
+          "recall_fake": [
+            1.0,
+            1.0
+          ],
+          "f1_fake": [
+            0.9737827715355805,
+            1.0
+          ],
+          "macro_f1": [
+            0.9834294668756043,
+            1.0
+          ],
+          "balanced_accuracy": [
+            0.9931237721021611,
+            1.0
+          ],
+          "mcc": [
+            0.9673961618264308,
+            1.0
+          ],
+          "roc_auc": [
+            0.9999999999999999,
+            1.0
+          ],
+          "pr_auc": [
+            0.9999999999999998,
+            1.0000000000000002
+          ]
+        }
+      },
+      "mcnemar_bert42_vs_svm": {
+        "a_right_b_wrong": 5,
+        "a_wrong_b_right": 3,
+        "p_exact": 0.7265625,
+        "p_holm": 1.0,
+        "significant_at_0.05": false
+      },
+      "acc_diff_bert42_minus_svm": {
+        "acc_diff_pp": 0.3129890453834161,
+        "ci95_pp": [
+          -0.46948356807512415,
+          1.2519561815336422
+        ]
+      },
+      "few_errors_note": "fewer than 10 errors for at least one model: report counts, do not interpret percentages"
+    }
+  }
+}

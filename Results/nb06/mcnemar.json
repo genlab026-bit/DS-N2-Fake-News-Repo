@@ -1,0 +1,57 @@
+{
+  "test": "exact McNemar (binomial on discordant pairs), two-sided; difference = paired bootstrap",
+  "comparisons": {
+    "C: DistilBERT s42 vs SVM": {
+      "status": "pre-registered (primary comparison)",
+      "a": "C_bert42",
+      "b": "C_svm",
+      "a_right_b_wrong": 27,
+      "a_wrong_b_right": 14,
+      "p_exact": 0.05958388801809633,
+      "acc_diff_pp": 0.34237555965236366,
+      "ci95_pp": [
+        0.0,
+        0.6584145377929951
+      ]
+    },
+    "R: DistilBERT s42 vs SVM": {
+      "status": "pre-registered",
+      "a": "R_bert42",
+      "b": "R_svm",
+      "a_right_b_wrong": 13,
+      "a_wrong_b_right": 2,
+      "p_exact": 0.00738525390625,
+      "acc_diff_pp": 0.24498886414253684,
+      "ci95_pp": [
+        0.08908685968820329,
+        0.4231625835189323
+      ]
+    },
+    "C: DistilBERT s43 vs SVM": {
+      "status": "post-hoc / exploratory (the plan tests seed 42 only)",
+      "a": "C_bert43",
+      "b": "C_svm",
+      "a_right_b_wrong": 27,
+      "a_wrong_b_right": 6,
+      "p_exact": 0.0003240634687244892,
+      "acc_diff_pp": 0.5530682117461216,
+      "ci95_pp": [
+        0.26336581511720025,
+        0.8427706083750319
+      ]
+    },
+    "C: DistilBERT s44 vs SVM": {
+      "status": "post-hoc / exploratory (the plan tests seed 42 only)",
+      "a": "C_bert44",
+      "b": "C_svm",
+      "a_right_b_wrong": 25,
+      "a_wrong_b_right": 5,
+      "p_exact": 0.0003249142318964005,
+      "acc_diff_pp": 0.5267316302344005,
+      "ci95_pp": [
+        0.26270740057939646,
+        0.7900974453516008
+      ]
+    }
+  }
+}

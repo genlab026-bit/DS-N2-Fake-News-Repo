@@ -1,0 +1,9 @@
+{
+  "n_articles": 752,
+  "steps": 32,
+  "baseline": "[PAD] embeddings ([CLS]/[SEP] kept)",
+  "target": "logit(fake) - logit(real)",
+  "completeness_abs_delta_median": 0.017334699630737305,
+  "completeness_abs_delta_p95": 2.1684032440185548,
+  "minutes": 169.6
+}

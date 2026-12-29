@@ -1,0 +1,73 @@
+{
+  "protocol": "L (train on C-train without topic k, test on C-test articles of topic k), SVM only",
+  "results": {
+    "T0": {
+      "name": "US domestic politics & economy",
+      "n": 903,
+      "errors_C_model": 8,
+      "errors_L_model": 17,
+      "acc_C_model": 0.991140642303433,
+      "acc_L_model": 0.9811738648947951,
+      "balanced_acc_C_model": 0.9877514479877378,
+      "balanced_acc_L_model": 0.9779987249569334,
+      "C_minus_L": {
+        "acc_diff_pp": 0.9966777408637939,
+        "ci95_pp": [
+          0.33222591362125353,
+          1.7718715393133966
+        ]
+      }
+    },
+    "T1": {
+      "name": "Social-media & video-style commentary",
+      "n": 1399,
+      "errors_C_model": 4,
+      "errors_L_model": 11,
+      "acc_C_model": 0.9971408148677627,
+      "acc_L_model": 0.9921372408863474,
+      "balanced_acc_C_model": 0.9791666666666667,
+      "balanced_acc_L_model": 0.9716559542082374,
+      "C_minus_L": {
+        "acc_diff_pp": 0.5003573981415377,
+        "ci95_pp": [
+          0.14117226590421508,
+          1.0007147962830532
+        ]
+      }
+    },
+    "T2": {
+      "name": "World news: governments & security",
+      "n": 856,
+      "errors_C_model": 11,
+      "errors_L_model": 10,
+      "acc_C_model": 0.9871495327102804,
+      "acc_L_model": 0.9883177570093458,
+      "balanced_acc_C_model": 0.9100892857142857,
+      "balanced_acc_L_model": 0.9439285714285715,
+      "C_minus_L": {
+        "acc_diff_pp": -0.1168224299065379,
+        "ci95_pp": [
+          -0.8177570093457875,
+          0.5841121495327117
+        ]
+      }
+    },
+    "T3": {
+      "name": "Foreign affairs: Russia, China, N. Korea",
+      "n": 639,
+      "errors_C_model": 5,
+      "errors_L_model": 10,
+      "acc_C_model": 0.9921752738654147,
+      "acc_L_model": 0.9843505477308294,
+      "balanced_acc_C_model": 0.9810606060606061,
+      "balanced_acc_L_model": 0.9621212121212122,
+      "C_minus_L": {
+        "acc_diff_pp": 0.7824726134585291,
+        "ci95_pp": [
+          0.15649452269170805,
+          1.5649452269170583
+        ]
+      }
+    }
+  }
+}

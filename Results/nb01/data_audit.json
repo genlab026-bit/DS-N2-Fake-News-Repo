@@ -1,0 +1,192 @@
+{
+  "raw": {
+    "n": 44898,
+    "real": 21417,
+    "fake": 23481
+  },
+  "subjects_shared_by_both_labels": [],
+  "words_per_text": {
+    "real": {
+      "mean": 393.8,
+      "median": 367.0,
+      "n_empty": 1,
+      "n_under_20": 1
+    },
+    "fake": {
+      "mean": 434.4,
+      "median": 373.0,
+      "n_empty": 714,
+      "n_under_20": 1132
+    }
+  },
+  "reuters_dateline_share": {
+    "real": 0.9851,
+    "fake": 0.0001
+  },
+  "reuters_word_share": {
+    "real": 0.9982,
+    "fake": 0.0131
+  },
+  "dates": {
+    "real": {
+      "n_unparsed": 0,
+      "min": "2016-01-13",
+      "max": "2017-12-31"
+    },
+    "fake": {
+      "n_unparsed": 10,
+      "min": "2015-03-31",
+      "max": "2018-02-19"
+    }
+  },
+  "cleaning_steps": [
+    {
+      "step": "raw",
+      "n": 44898,
+      "real": 21417,
+      "fake": 23481
+    },
+    {
+      "step": "after_short_text",
+      "n": 43765,
+      "real": 21416,
+      "fake": 22349,
+      "fake_share": 0.5107
+    },
+    {
+      "step": "after_exact_dedup",
+      "n": 38020,
+      "real": 20927,
+      "fake": 17093,
+      "fake_share": 0.4496
+    },
+    {
+      "step": "after_near_dup_conflicts",
+      "n": 38018,
+      "real": 20926,
+      "fake": 17092,
+      "fake_share": 0.4496
+    }
+  ],
+  "removed_by_reason": [
+    {
+      "reason": "exact_dup",
+      "label": 0,
+      "n": 489
+    },
+    {
+      "reason": "exact_dup",
+      "label": 1,
+      "n": 5256
+    },
+    {
+      "reason": "nd_label_conflict",
+      "label": 0,
+      "n": 1
+    },
+    {
+      "reason": "nd_label_conflict",
+      "label": 1,
+      "n": 1
+    },
+    {
+      "reason": "short_text",
+      "label": 0,
+      "n": 1
+    },
+    {
+      "reason": "short_text",
+      "label": 1,
+      "n": 1132
+    }
+  ],
+  "near_dup": {
+    "threshold": 0.8,
+    "shingle_words": 5,
+    "num_perm": 128,
+    "bands_rows": [
+      16,
+      8
+    ],
+    "candidate_pairs": 275,
+    "pairs_above_threshold": 130,
+    "groups_2plus_after_conflicts": 113,
+    "articles_in_groups_2plus": 237,
+    "mixed_label_groups_removed": 1,
+    "rows_in_mixed_groups_removed": 2
+  },
+  "source_stripping": {
+    "reuters_dateline": {
+      "real": 20613,
+      "fake": 1
+    },
+    "reuters_word": {
+      "real": 20889,
+      "fake": 209
+    },
+    "featured_image": {
+      "real": 0,
+      "fake": 8160
+    },
+    "image_photo_credit": {
+      "real": 1,
+      "fake": 7435
+    },
+    "21st_century_wire": {
+      "real": 0,
+      "fake": 618
+    },
+    "getty_images": {
+      "real": 0,
+      "fake": 3942
+    },
+    "rows_changed": {
+      "real": 20889,
+      "fake": 9626
+    },
+    "reuters_word_left_after_strip": 0
+  },
+  "temporal_split": {
+    "date_window": [
+      "2016-01-13",
+      "2017-12-31"
+    ],
+    "rows_outside_window_or_no_date": 1897,
+    "date_ranges": {
+      "train": [
+        "2016-01-13",
+        "2017-12-31"
+      ],
+      "val": [
+        "2017-10-21",
+        "2017-12-14"
+      ],
+      "test": [
+        "2017-11-22",
+        "2017-12-31"
+      ]
+    }
+  },
+  "split_sizes": {
+    "R": {
+      "train": 35918,
+      "val": 4490,
+      "test": 4490
+    },
+    "D": {
+      "train": 30411,
+      "val": 3810,
+      "test": 3797
+    },
+    "C": {
+      "train": 30411,
+      "val": 3810,
+      "test": 3797
+    },
+    "T": {
+      "train": 28896,
+      "val": 3612,
+      "test": 3613
+    }
+  }
+}

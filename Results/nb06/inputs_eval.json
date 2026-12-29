@@ -1,0 +1,49 @@
+{
+  "md5_of_inputs": {
+    "svm_C_test.csv": {
+      "md5": "0f539240090940cc934a9984bb2ac760",
+      "path": "/kaggle/input/notebooks/seifmagdy834/notebook-3-svm/preds/svm_C_test.csv"
+    },
+    "bert_C_s42_test.csv": {
+      "md5": "1c2258b3b50566c1ad50582efce1d778",
+      "path": "/kaggle/input/notebooks/seifmagdy834/nb04-distilbert/preds/bert_C_s42_test.csv"
+    },
+    "bert_R_s42_test.csv": {
+      "md5": "37ba4c2c8c6fa57d86c6d72ed9261198",
+      "path": "/kaggle/input/notebooks/seifmagdy834/nb04-distilbert/preds/bert_R_s42_test.csv"
+    },
+    "svm_R_test.csv": {
+      "md5": "2794b705eab7b5197dd6d24935f1ee5e",
+      "path": "/kaggle/input/notebooks/seifmagdy834/notebook-3-svm/preds/svm_R_test.csv"
+    },
+    "cost_svm.json": {
+      "md5": "61069c671151561257fcbe1726be1d8b",
+      "path": "/kaggle/input/notebooks/seifmagdy834/notebook-3-svm/results/cost_svm.json"
+    },
+    "cost_bert.json": {
+      "md5": "9ec5c1b9d14b36e7b9e8b223f7f675c0",
+      "path": "/kaggle/input/notebooks/seifmagdy834/nb04-distilbert/results/cost_bert.json"
+    },
+    "svm_top_by_group.csv": {
+      "md5": "686a76f3e51f419b810921626cdb53c7",
+      "path": "/kaggle/input/datasets/seifmagdy834/nb05-attribution-outputs/svm_top_by_group.csv"
+    },
+    "svm_global_weights_top30.csv": {
+      "md5": "69f3770d8f9c9b4fb9ab25a340ab14c1",
+      "path": "/kaggle/input/datasets/seifmagdy834/nb05-attribution-outputs/svm_global_weights_top30.csv"
+    },
+    "bert_top_by_group.csv": {
+      "md5": "778f75d65b82d46d706bdacdbb3a3b46",
+      "path": "/kaggle/input/datasets/seifmagdy834/nb05-attribution-outputs/bert_top_by_group.csv"
+    },
+    "overlap_by_group.csv": {
+      "md5": "5d90236c70c39a453177f8875f328ef6",
+      "path": "/kaggle/input/datasets/seifmagdy834/nb05-attribution-outputs/overlap_by_group.csv"
+    },
+    "ig_info.json": {
+      "md5": "35b50fd25cf051852bd193ac9e94cf40",
+      "path": "/kaggle/input/datasets/seifmagdy834/nb05-attribution-outputs/ig_info.json"
+    }
+  },
+  "notebook5_files_read_from": "uploaded dataset nb05-attribution-outputs (copy of Notebook 5 outputs, as on GitHub Results/nb05)"
+}

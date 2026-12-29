@@ -1,0 +1,5 @@
+topic,train_real,train_fake,val_real,val_fake,test_real,test_fake,all_real,all_fake,fake_share,near_single_class,analysed_alone,mean_topic_prob,top_words
+0,5401,1817,671,242,689,214,6761,2273,0.2516,False,True,0.7449,"republican, state, house, percent, new, republicans, senate, tax, party, states"
+1,912,10213,122,1261,96,1303,1130,12777,0.9187,False,True,0.7785,"people, just, like, donald, video, hillary, twitter, obama, clinton, news"
+2,6062,490,762,56,800,56,7624,602,0.0732,False,True,0.7636,"government, state, people, minister, year, military, police, united, country, told"
+3,4363,1153,541,155,507,132,5411,1440,0.2102,False,True,0.7307,"russia, china, house, north, russian, united, korea, states, security, foreign"

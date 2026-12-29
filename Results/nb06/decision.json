@@ -1,0 +1,44 @@
+{
+  "primary_outcome": "DistilBERT (seed 42) accuracy drop Acc(R) - Acc(C), percentile bootstrap 95% CI",
+  "distilbert_R_minus_C": {
+    "delta_pp": 0.3505052928316932,
+    "ci95_pp": [
+      0.1438775073276055,
+      0.5612995665901929
+    ]
+  },
+  "rule": "Branch A if delta >= 5.0 pp AND lower CI bound > 0; otherwise Branch B (fixed before results)",
+  "branch": "B",
+  "branch_meaning": "standard ISOT accuracy is largely robust to these controls",
+  "svm_R_minus_C (reported, not used for the decision)": {
+    "delta_pp": 0.44789198834152,
+    "ci95_pp": [
+      0.12980400656243674,
+      0.769943215045521
+    ]
+  },
+  "secondary_outcomes (SVM, reported only)": {
+    "R_minus_D (duplicates)": {
+      "delta_pp": 0.10551642868915634,
+      "ci95_pp": [
+        -0.16807680779515666,
+        0.3789593589593854
+      ]
+    },
+    "D_minus_C (source markers; same test articles, paired)": {
+      "delta_pp": 0.34237555965236366,
+      "ci95_pp": [
+        0.10534632604688454,
+        0.6057413747695528
+      ]
+    },
+    "C_minus_T (time)": {
+      "delta_pp": -0.3499346615144283,
+      "ci95_pp": [
+        -0.7186803338921621,
+        -0.02983840652092232
+      ]
+    },
+    "note": "accuracy differences; T test set is 89% real, see balanced accuracy in overall.json"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "all_test": {
+    "n": 4490,
+    "exact_copy_in_train": 960,
+    "exact_or_near_copy_in_train": 978,
+    "share_exact": 0.2138,
+    "share_exact_or_near": 0.2178
+  },
+  "real_test": {
+    "n": 2142,
+    "exact_copy_in_train": 75,
+    "exact_or_near_copy_in_train": 84,
+    "share_exact": 0.035,
+    "share_exact_or_near": 0.0392
+  },
+  "fake_test": {
+    "n": 2348,
+    "exact_copy_in_train": 885,
+    "exact_or_near_copy_in_train": 894,
+    "share_exact": 0.3769,
+    "share_exact_or_near": 0.3807
+  },
+  "test_with_20_plus_words": {
+    "n": 4382,
+    "exact_copy_in_train": 904,
+    "exact_or_near_copy_in_train": 922,
+    "share_exact": 0.2063,
+    "share_exact_or_near": 0.2104
+  }
+}

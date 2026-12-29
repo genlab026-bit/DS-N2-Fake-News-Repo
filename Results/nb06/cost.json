@@ -1,0 +1,51 @@
+{
+  "svm": {
+    "model": "TF-IDF + LinearSVC (protocol C)",
+    "hardware": "CPU only",
+    "cpu_count": 4,
+    "train_seconds": 94.3,
+    "latency_on_1000_test_articles": {
+      "batch_1": {
+        "mean_ms_per_article": 1.6948,
+        "sd_ms_per_article": 0.0599
+      },
+      "batch_32": {
+        "mean_ms_per_article": 0.8222,
+        "sd_ms_per_article": 0.0283
+      }
+    },
+    "warmup_runs": 3,
+    "timed_runs": 10,
+    "model_size_mb": 2.29,
+    "peak_process_memory_mb": 3975.3,
+    "note": "peak memory is for the whole notebook process (upper bound)"
+  },
+  "distilbert": {
+    "model": "DistilBERT (protocol C, seed 42)",
+    "gpu": "Tesla T4",
+    "train_seconds": 403.0,
+    "peak_gpu_mem_training_mb": 1725.6,
+    "latency_on_1000_test_articles": {
+      "batch_1": {
+        "mean_ms_per_article": 7.2437,
+        "sd_ms_per_article": 0.1172
+      },
+      "batch_32": {
+        "mean_ms_per_article": 2.2421,
+        "sd_ms_per_article": 0.0289
+      }
+    },
+    "warmup_runs": 3,
+    "timed_runs": 10,
+    "model_size_mb": 268.6,
+    "n_parameters": 66955010
+  },
+  "ratios_distilbert_over_svm": {
+    "model_size": 117.29257641921399,
+    "latency_batch_1": 4.274073637007316,
+    "latency_batch_32": 2.7269520797859403,
+    "train_time": 4.273594909862142
+  },
+  "hardware_note": "SVM measured on a 4-core CPU (Kaggle); DistilBERT on one NVIDIA Tesla T4 GPU. Ratios compare these setups, not equal hardware.",
+  "memory_note": "SVM peak memory is the whole notebook process (upper bound); DistilBERT is peak GPU memory in training."
+}

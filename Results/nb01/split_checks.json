@@ -1,0 +1,66 @@
+{
+  "R": {
+    "sizes_add_up": true,
+    "no_uid_in_two_splits": true,
+    "sizes": {
+      "train": 35918,
+      "val": 4490,
+      "test": 4490
+    },
+    "fake_share": {
+      "train": 0.523,
+      "val": 0.5229,
+      "test": 0.5229
+    },
+    "fake_share_within_1pp": true
+  },
+  "D": {
+    "sizes_add_up": true,
+    "no_uid_in_two_splits": true,
+    "sizes": {
+      "train": 30411,
+      "val": 3810,
+      "test": 3797
+    },
+    "fake_share": {
+      "train": 0.4496,
+      "val": 0.4499,
+      "test": 0.449
+    },
+    "no_group_in_two_splits": true,
+    "fake_share_within_1pp": true
+  },
+  "C": {
+    "sizes_add_up": true,
+    "no_uid_in_two_splits": true,
+    "sizes": {
+      "train": 30411,
+      "val": 3810,
+      "test": 3797
+    },
+    "fake_share": {
+      "train": 0.4496,
+      "val": 0.4499,
+      "test": 0.449
+    },
+    "no_group_in_two_splits": true,
+    "fake_share_within_1pp": true
+  },
+  "T": {
+    "sizes_add_up": true,
+    "no_uid_in_two_splits": true,
+    "sizes": {
+      "train": 28896,
+      "val": 3612,
+      "test": 3613
+    },
+    "fake_share": {
+      "train": 0.4972,
+      "val": 0.1188,
+      "test": 0.1107
+    },
+    "no_group_in_two_splits": true
+  },
+  "no_exact_hash_twice_in_clean": true,
+  "all_pass": true
+}

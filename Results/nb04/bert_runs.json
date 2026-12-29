@@ -1,0 +1,46 @@
+{
+  "bert_C_s42": {
+    "protocol": "C",
+    "seed": 42,
+    "lr": 5e-05,
+    "train_seconds": 403.0,
+    "epochs_run": 2,
+    "best_epoch_by_val_loss": 1,
+    "best_val_loss": 0.02235,
+    "val_macro_f1": 0.99497,
+    "peak_gpu_mem_mb": 1725.6
+  },
+  "bert_R_s42": {
+    "protocol": "R",
+    "seed": 42,
+    "lr": 5e-05,
+    "train_seconds": 702.4,
+    "epochs_run": 3,
+    "best_epoch_by_val_loss": 2,
+    "best_val_loss": 0.00543,
+    "val_macro_f1": 0.99933,
+    "peak_gpu_mem_mb": 1725.6
+  },
+  "bert_C_s43": {
+    "protocol": "C",
+    "seed": 43,
+    "lr": 5e-05,
+    "train_seconds": 797.8,
+    "epochs_run": 4,
+    "best_epoch_by_val_loss": 4,
+    "best_val_loss": 0.00955,
+    "val_macro_f1": 0.99841,
+    "peak_gpu_mem_mb": 1725.6
+  },
+  "bert_C_s44": {
+    "protocol": "C",
+    "seed": 44,
+    "lr": 5e-05,
+    "train_seconds": 402.9,
+    "epochs_run": 2,
+    "best_epoch_by_val_loss": 1,
+    "best_val_loss": 0.00759,
+    "val_macro_f1": 0.99761,
+    "peak_gpu_mem_mb": 1725.6
+  }
+}
